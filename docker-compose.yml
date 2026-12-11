@@ -1,0 +1,11 @@
+services:
+  agrogranja:
+    build: .
+    restart: unless-stopped
+    ports: ["3000:3000"]
+    environment:
+      ADMIN_PASSWORD: "cambia-esta-clave"
+      COOKIE_SECURE: "0"   # ponlo en "1" si lo publicas con HTTPS
+    volumes: ["agro-datos:/data"]
+volumes:
+  agro-datos:

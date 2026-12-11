@@ -1,0 +1,14 @@
+{
+  "name": "agrogranja-manager-servidor",
+  "version": "1.0.0",
+  "description": "AgroGranja Manager: servidor central con base de datos SQLite para varios usuarios y dispositivos",
+  "private": true,
+  "engines": { "node": ">=22.13" },
+  "scripts": {
+    "start": "node --no-warnings server.js",
+    "demo": "node --no-warnings server.js --seed-demo",
+    "backup": "node --no-warnings server.js --backup",
+    "build": "python3 build.py",
+    "test": "node tests/api.test.js"
+  }
+}
